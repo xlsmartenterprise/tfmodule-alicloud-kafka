@@ -1,16 +1,17 @@
 resource "alicloud_alikafka_instance" "default" {
-  count          = var.create ? 1 : 0
-  name           = var.kafka_instance_name
-  instance_type  = var.instance_type
-  partition_num  = var.partition_num
-  disk_type      = var.disk_type
-  disk_size      = var.disk_size
-  io_max         = var.io_max
-  deploy_type    = var.deploy_type
-  spec_type      = var.spec_type
-  paid_type      = var.paid_type
-  vswitch_id     = var.vswitch_id
-  security_group = var.security_group_id
+  count             = var.create ? 1 : 0
+  name              = var.kafka_instance_name
+  instance_type     = var.instance_type
+  partition_num     = var.partition_num
+  disk_type         = var.disk_type
+  disk_size         = var.disk_size
+  io_max            = var.io_max
+  deploy_type       = var.deploy_type
+  spec_type         = var.spec_type
+  paid_type         = var.paid_type
+  vswitch_id        = var.vswitch_id
+  security_group    = var.security_group_id
+  enable_auto_group = var.enable_auto_group
 }
 
 resource "alicloud_alikafka_consumer_group" "default" {

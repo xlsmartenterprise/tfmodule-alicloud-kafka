@@ -92,6 +92,7 @@ module "kafka_production" {
 | local_topic | Whether the topic is localTopic or not | `bool` | `false` | no |
 | compact_topic | Whether the topic is compactTopic or not | `bool` | `false` | no |
 | topic_remark | This attribute is a concise description of topic | `string` | `""` | no |
+| enable_auto_group | Whether to enable automatic group creation for Kafka consumers | `bool` | `true` | no |
 
 ## Outputs
 
@@ -107,6 +108,7 @@ module "kafka_production" {
 | kafka_topic_partition_num | The number of partitions of the Kafka topic |
 | kafka_topic_local_topic | Whether the Kafka topic is a local topic |
 | kafka_topic_compact_topic | Whether the Kafka topic is a compact topic |
+| this_kafka_instance_enable_auto_group | Whether auto group is enabled on the Kafka instance |
 
 ## Requirements
 

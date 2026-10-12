@@ -47,3 +47,8 @@ output "kafka_topic_compact_topic" {
   description = "Whether the Kafka topic is a compact topic"
   value       = try(alicloud_alikafka_topic.default.compact_topic, false)
 }
+
+output "this_kafka_instance_enable_auto_group" {
+  description = "Whether auto group is enabled on the Kafka instance."
+  value       = try(alicloud_alikafka_instance.default[0].enable_auto_group, null)
+}

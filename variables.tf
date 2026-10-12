@@ -112,3 +112,9 @@ variable "topic_remark" {
   type        = string
   default     = ""
 }
+
+variable "enable_auto_group" {
+  description = "Whether to enable automatic group creation for Kafka consumers. Defaults to true."
+  type        = bool
+  default     = true
+}
